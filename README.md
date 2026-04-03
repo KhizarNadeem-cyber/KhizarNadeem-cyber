@@ -1,16 +1,34 @@
-## Hi there 👋
+👋 Hi, I'm Muhammad Khizar Nadeem
 
-<!--
-**KhizarNadeem-cyber/KhizarNadeem-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cyber Security Learner  
+🧠 TryHackMe Rooms Completed (4+)  
+🎯 Goal: Become a SOC Analyst  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+🧠 Skills
+- Networking Basics
+- Linux Basics
+- Web Security Basics
+- Reconnaissance
+
+
+
+🛠️ Tools Learning
+- Nmap
+- Wireshark
+- Burp Suite (Basic)
+
+
+
+📂 Projects
+- TryHackMe Writeups (Coming Soon)
+- Cyber Security Notes
+
+
+📈 Currently Learning
+- Linux for Hackers
+- Networking Fundamentals
+- Cyber Security Basics
+
+
